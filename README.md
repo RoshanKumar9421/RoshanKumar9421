@@ -105,7 +105,7 @@ I enjoy solving algorithmic problems and continuously improving my problem-solvi
 
 <p align="center">
 
-<a href="https://leetcode.com/roshankumar9421/">
+<a href="https://leetcode.com/Roshan9421/">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
