@@ -272,7 +272,7 @@ Python is one of my main tools for **AI, automation, data analysis and problem s
 <img src="https://skillicons.dev/icons?i=twitter" width="45"/>
 </a>
 
-<a href="https://leetcode.com/Roshan0421/">
+<a href="https://leetcode.com/Roshan9421/">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/leetcode/leetcode-original.svg" width="45"/>
 </a>
 
