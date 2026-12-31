@@ -1,105 +1,19 @@
 <h1 align="center">Hi 👋, I'm Roshan Kumar</h1>
 
-<h3 align="center">
-🚀 DSA & Competitive Programming | 🤖 AI & Machine Learning | 🐍 Python
-</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=roshankumar9421&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-</p>
 
-<p align="center">
-  <a href="https://github.com/roshankumar9421">
-    <img src="https://img.shields.io/github/followers/roshankumar9421?label=Followers&style=for-the-badge" />
-  </a>
-  <a href="https://github.com/roshankumar9421?tab=repositories">
-    <img src="https://img.shields.io/github/stars/roshankumar9421?label=Stars&style=for-the-badge" />
-  </a>
-</p>
+### `roshan@github:~$ whoami`
 
----
+![Roshan's profile card](./profile.svg)
 
-## 👨‍💻 About Me
+[![LeetCode](https://img.shields.io/badge/LeetCode-Roshan9421-orange?logo=leetcode)](https://leetcode.com/u/Roshan9421/)
+[![Email](https://img.shields.io/badge/Email-yadavroshankumar8271@gmail.com-red?logo=gmail)](mailto:you@example.com)
 
-* 🎓 Computer Science Engineering Student
-* 🧠 Passionate about **Data Structures & Algorithms**
-* ⚔️ Practicing **Competitive Programming**
-* 🤖 Exploring **Artificial Intelligence & Machine Learning**
-* 🐍 Building projects with **Python**
-* 💻 Solving problems on **LeetCode & Codeforces**
-* 🔥 Interested in problem solving, algorithms and intelligent systems
-* 🌱 Currently improving my **DSA + CP + AI** skills
-* 🚀 Always learning, building and solving
+![Profile views](https://komarev.com/ghpvc/?username=YOUR_USERNAME)
 
-### 💬 Ask me about
 
-**DSA • C++ • Competitive Programming • Python • AI • Machine Learning**
 
-### 📫 Contact
 
-**Email:** [yadavroshankumar8271@gmail.com](mailto:yadavroshankumar8271@gmail.com)
-
----
-
-# 🧠 My Core Focus
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/DSA-Problem%20Solving-blue?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Competitive-Programming-orange?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI-Artificial%20Intelligence-purple?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Python-Programming-yellow?style=for-the-badge"/>
-
-</p>
-
-```text
-                 🚀 MY LEARNING JOURNEY
-
-                         Roshan
-                            │
-             ┌──────────────┼──────────────┐
-             │              │              │
-            DSA             CP             AI
-             │              │              │
-      ┌──────┼──────┐       │        ┌─────┼─────┐
-      │      │      │       │        │     │     │
-    Arrays Trees Graphs  Contests   ML    GenAI  NLP
-      │      │      │       │        │     │     │
-      └──────┼──────┘       │        └─────┼─────┘
-             │              │              │
-             └──────────────┼──────────────┘
-                            │
-                         Python
-```
-
----
-
-# ⚔️ Competitive Programming
-
-I enjoy solving algorithmic problems and continuously improving my problem-solving skills.
-
-### 🧩 Topics I'm Practicing
-
-* Arrays & Strings
-* Linked Lists
-* Stack & Queue
-* Hashing
-* Recursion & Backtracking
-* Binary Search
-* Sorting Algorithms
-* Sliding Window
-* Two Pointers
-* Greedy Algorithms
-* Dynamic Programming
-* Trees & BST
-* Heaps
-* Graphs
-* BFS & DFS
-* Shortest Path Algorithms
-* Topological Sorting
-* Minimum Spanning Tree
-* Bit Manipulation
-* Mathematical Algorithms
 
 ### 🏆 Coding Platforms
 
@@ -121,88 +35,12 @@ I enjoy solving algorithmic problems and continuously improving my problem-solvi
 
 ---
 
-# 🤖 Artificial Intelligence
 
-Currently exploring the world of **Artificial Intelligence and Machine Learning**.
+             
 
-### 🔬 Areas I'm Exploring
 
-* Machine Learning
-* Deep Learning
-* Generative AI
-* Large Language Models
-* Natural Language Processing
-* AI Agents
-* Prompt Engineering
-* LangChain
-* RAG
-* AI APIs
-* Vector Databases
-* Model Integration
 
-```text
-                 🤖 AI ROADMAP
 
-                    Artificial Intelligence
-                            │
-             ┌──────────────┼──────────────┐
-             │              │              │
-            ML             GenAI           NLP
-             │              │              │
-       ┌─────┼─────┐       │        ┌─────┼─────┐
-       │     │     │       │        │     │     │
-    Models Data  Eval    LLMs      Text  Embeddings
-       │           │       │        │       │
-       └───────────┴───────┼────────┴───────┘
-                           │
-                        AI Apps
-                           │
-                    🚀 AI Projects
-```
-
----
-
-# 🐍 Python
-
-Python is one of my main tools for **AI, automation, data analysis and problem solving**.
-
-### 🛠️ Python Ecosystem
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,numpy,pytorch,tensorflow" />
-
-</p>
-
-### Libraries & Tools
-
-* Python
-* NumPy
-* Pandas
-* Matplotlib
-* Scikit-learn
-* PyTorch
-* TensorFlow
-* LangChain
-* Jupyter Notebook
-
----
-
-# 💻 Programming Languages
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=cpp,python,c" />
-
-</p>
-
-### Main Languages
-
-| Language  | Main Usage                    |
-| --------- | ----------------------------- |
-| 🟦 C++    | DSA & Competitive Programming |
-| 🐍 Python | AI, ML & Automation           |
-| ⚙️ C      | Programming Fundamentals      |
 
 ---
 
